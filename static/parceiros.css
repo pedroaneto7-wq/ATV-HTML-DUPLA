@@ -1,19 +1,50 @@
 *{
-    padding: 0;
     margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
-h1{
-    font-size: 40px;
-    font-family: 'Times New Roman', Times, serif;
-    color: pink;
+nav{
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
 }
 
+h1{
+    text-align: center;
+    margin: 10px;
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: underline;
+}
+
+img{
+    display: flex;
+    max-width:  50%;
+    margin:  5px auto;
+}
+
+p{
+    text-align: center;
+    font-size: 25px;
+    color: rgb(8, 8, 8);
+}
+
+
+footer{
+    text-align: center;
+    position: fixed;
+    width: 50%;
+    bottom: 0;
+}
+
+
 body{
-    /*ORGANIZAR IMAGEM*/
+    background-image: url(../static/img/parceiros.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
+
