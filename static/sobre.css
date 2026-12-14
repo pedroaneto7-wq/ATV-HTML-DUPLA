@@ -3,46 +3,28 @@
     padding: 0;
     box-sizing: border-box;
 }
-
 nav{
     text-align: center;
-    position: fixed;
-    width: 100%;
-    top: 0;
-}
-
-h1{
-    text-align: center;
-    margin: 10px;
-    font-size: 40px;
-    font-family: 'Times New Roman', Times, serif;
+    margin: 5%;
+    font-size: 25px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
 }
 
 img{
     display: flex;
-    max-width:  50%;
-    margin:  5px auto;
+    max-width: 50%;
+    margin: 5px auto;
 }
 
 p{
-    text-align: center;
-    font-size: 25px;
-    color: rgb(9, 8, 8);
+    text-align: verdana;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
 }
 
-
 footer{
-    text-align: center;
+    text-align: justify;
     position: fixed;
     width: 100%;
     bottom: 0;
-}
-
-
-body{
-    /*ORGANIZAR IMAGEM*/
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
 }

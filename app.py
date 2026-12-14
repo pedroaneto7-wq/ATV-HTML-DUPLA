@@ -18,7 +18,7 @@ def sobre():
 def parceiros():
     return render_template('parceiros.html')
 
-@app.route('/home')
+@app.route('/')
 def home():
     return render_template('home.html')
 
