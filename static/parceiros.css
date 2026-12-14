@@ -1,38 +1,67 @@
 *{
-    margin: 0;
+    margin: 10;
     padding: 0;
     box-sizing: border-box;
 }
+
 nav{
     text-align: center;
-    margin: 5%;
-    font-size: 25px;
-    font-family:'Times New Roman', Times, serif;
+    position: static;
+    width: 100%;
+    top: 0;
+}
+
+h1{
+    text-align: center;
+    margin: 10px;
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
 }
 
 img{
     display: flex;
-    max-width: 10%;
-    margin: 1% auto;
-}
-
-p{
-    text-align: verdana;
-    font-size: 20px;
-    color: rgb(0, 0, 0);
+    max-width:  50%;
+    margin:  5px auto;
 }
 
 footer{
-    text-align: center;
-    position: fixed;
-    width: 50%;
+    text-align: left;
+    position: relative;
+    width: 100%;
     bottom: 0;
 }
 
-body {
+p{
+    text-align: center;
+    font-size: 25px;
+    color: rgb(1, 1, 1);
+}
+
+
+body{
     background-image: url(../static/img/parceiros.jpg);
-    background-position:  center;
+    background-position: center;
     background-size: cover;
-    background-repeat:  no-repeat;
+    background-repeat: no-repeat;
     background-attachment: fixed;
+}
+
+
+/* Aumenta o título "Parcerias" */
+.fundo-branco {
+  background-color: #ffffff;
+  color: #111111;
+  font-size: 48px;       /* Aumente ou diminua esse número conforme preferir */
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+/* Aumenta os nomes da lista de parceiros */
+.lista-parceiros {
+  background-color: #ffffff;
+  color: #111111;
+  font-size: 28px;       /* Aumente ou diminua esse número conforme preferir */
+  padding: 16px 32px;
+  border-radius: 8px;
+  list-style-type: "- ";
 }
