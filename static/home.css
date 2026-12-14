@@ -1,0 +1,42 @@
+/* RESET DO NAVEGADOR */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    text-align: center;
+    margin: 5%;
+    font-size: 25px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+img{
+    display: flex;
+    max-width: 50%;
+    margin: 5px auto;
+}
+
+p{
+    text-align: verdana;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+}
+
+footer{
+    text-align: justify;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+.body-home{
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-home{
+    background-image: url();
+}
